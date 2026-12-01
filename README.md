@@ -1,2 +1,2 @@
 # klinik-app-mobile
-latihan dan tugas untuk mata kulaih mobile programming
+latihan dan tugas untuk mata kuliah mobile programming
