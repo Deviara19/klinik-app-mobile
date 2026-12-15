@@ -1,7 +1,7 @@
 import 'package:dio/dio.dart'; 
    
  final Dio dio = Dio(BaseOptions( 
-     baseUrl: 'https://63588b60c27556d2893f7a12.mockapi.io/', 
+     baseUrl: 'https://6b175c81130972d84bdbc59b.mockapi.io/', 
      connectTimeout: 5000, 
      receiveTimeout: 3000)); 
    
